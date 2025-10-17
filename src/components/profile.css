@@ -1,0 +1,42 @@
+.profile-wrap{
+  padding: 2.5rem 6%;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-card{
+  width: 100%;
+  max-width: 720px;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.06);
+}
+
+.profile-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.profile-header .actions button{ margin-left: 0.5rem }
+
+.profile-view p{ margin: 0.5rem 0 }
+
+.profile-edit label{ display:block; margin-top: 0.6rem; color:var(--muted) }
+.profile-edit input, .profile-edit textarea{
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--surface-2);
+  margin-top: 0.25rem;
+}
+
+.profile-edit textarea{ min-height: 96px; resize: vertical }
+
+.secondary{
+  background: transparent; border: 1px solid var(--surface-2); padding: 0.45rem 0.65rem; border-radius:8px; cursor:pointer; color:var(--text)
+}
+
+.danger{ background: #ef4444; color: var(--surface); border:none; padding:0.45rem 0.65rem; border-radius:8px }

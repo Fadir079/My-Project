@@ -1,0 +1,4 @@
+.site-footer{ background: var(--surface); padding: 1.5rem 6%; border-top: 1px solid var(--surface-2); margin-top: 3rem }
+.footer-inner{ max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center }
+.footer-inner .links a{ margin-left: 1rem; color: var(--text); text-decoration:none }
+.footer-inner .links a:hover{ color: var(--accent) }

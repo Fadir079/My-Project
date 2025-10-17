@@ -1,0 +1,101 @@
+.cart-wrap{ 
+    padding: 2rem 6%; 
+}
+
+.cart-list{ 
+    max-width: 980px; 
+    margin: 0 auto; 
+}
+
+.cart-item{ 
+    display:flex; 
+    gap: 1rem; 
+    align-items:center; 
+    padding: 0.75rem; 
+    border-bottom: 1px solid var(--surface-2);
+}
+
+.cart-thumb img{ 
+    width: 96px; 
+    height: 64px; 
+    object-fit: cover; 
+    border-radius: 6px;
+}
+
+.cart-info{ 
+    flex: 1; 
+}
+
+.cart-info h4{ 
+    margin: 0 0 0.25rem; 
+}
+
+.cart-info .price{ 
+    color: var(--text); 
+    font-weight: 600; 
+}
+
+.qty{ 
+    display:flex; 
+    gap:0.5rem; 
+    align-items:center; 
+    margin-top:0.5rem 
+}
+
+.qty button{ 
+    padding:0.25rem 0.5rem 
+}
+
+.qty input{ 
+    width:48px; 
+    text-align:center; 
+    padding:0.25rem 
+}
+
+.cart-actions .remove{ 
+    background:transparent; 
+    border:1px solid var(--surface-2); 
+    padding:0.4rem 0.6rem; 
+    border-radius:6px; 
+    cursor:pointer 
+}
+
+.cart-summary{ 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+    padding:1rem 0 
+}
+
+.cart-cta button{ 
+    margin-left:0.5rem 
+}
+
+.secondary{ 
+    background: transparent; 
+    border: 1px solid var(--surface-2); 
+    padding: 0.45rem 0.65rem; 
+    border-radius:8px; 
+    cursor:pointer; 
+    color: var(--text); 
+}
+
+.undo-banner{ 
+    display:flex; 
+    gap:0.75rem; 
+    align-items:center; 
+    justify-content:center; 
+    padding:0.5rem; 
+    background: color-mix(in srgb, var(--accent) 8%, var(--bg)); 
+    border:1px solid color-mix(in srgb, var(--accent) 14%, var(--bg)); 
+    border-radius:6px; 
+    margin:0.75rem 0 
+}
+
+.undo-banner button{ 
+    background:var(--accent); 
+    color:var(--surface); 
+    border:none; 
+    padding:0.35rem 0.6rem; 
+    border-radius:6px 
+}
